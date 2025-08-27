@@ -69,7 +69,7 @@ You: exit
 ## 📁 Project Structure
 ```
 .
-├── chat_bot.py          # Main application code
+├── main.py          # Main application code
 ├── .env                 # Environment variables (ignored by git)
 ├── .gitignore          # Git ignore rules
 └── README.md           # This file
